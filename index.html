@@ -320,6 +320,27 @@ const UNG_DUNG = [
     nhan: "moi", tuKhoa: "qr code ma qr vietqr chuyen khoan wifi danh thiep vcard",
   },
   {
+    nhom: "tienich", ten: "Đăng ký nghỉ phép", bieuTuong: "nghiPhep",
+    moTa: "Chọn tên là tạo đơn nghỉ phép năm, việc riêng, không lương, ốm đau. Xem số ngày phép còn lại, tải đơn Word về in ký.",
+    url: "https://thichaihg83hg.github.io/chamcong-btg/dangkynghi.html",
+    nhan: "moi", ghiChu: "Không cần đăng nhập",
+    tuKhoa: "nghi phep don nghi viec rieng khong luong om dau thai san phep nam so ngay phep",
+  },
+  {
+    nhom: "tienich", ten: "Lịch công tác lãnh đạo Ban", bieuTuong: "lich",
+    moTa: "Lịch công tác tuần của các đồng chí lãnh đạo Ban, xem theo từng ngày trên điện thoại, máy tính và TV phòng họp.",
+    url: "https://thichaihg83hg.github.io/chamcong-btg/lich.html",
+    nhan: "moi", ghiChu: "Xem trên điện thoại, TV",
+    tuKhoa: "lich cong tac lanh dao ban lich tuan truong ban pho truong ban",
+  },
+  {
+    nhom: "tienich", ten: "Chấm công", bieuTuong: "chamCong",
+    moTa: "Chấm công ngày, làm thêm giờ theo từng phòng; theo dõi đơn nghỉ, số phép; xuất bảng Excel cho kế toán.",
+    url: "https://thichaihg83hg.github.io/chamcong-btg/",
+    nhan: "moi", ghiChu: "Lãnh đạo phòng, kế toán",
+    tuKhoa: "cham cong bang cham cong lam them gio cong tac phi ke toan excel",
+  },
+  {
     nhom: "noibo", ten: "Màn hình công tác Tuyên giáo", bieuTuong: "bieuDo",
     moTa: "Màn hình điều hành cho TV phòng họp: chỉ số các mảng công tác theo kỳ báo cáo, văn bản tham mưu, bản đồ dư luận xã hội trên địa bàn và tin địa phương chạy chữ.",
     url: "https://ngacvantuanhg.github.io/man-hinh-tuyen-giao/",
@@ -372,6 +393,9 @@ const BIEU_TUONG = {
   dvc:  '<path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M14 3v5h5"/><path d="M9 14l2 2 4-4"/>',
   bieuDo:'<rect x="3" y="3" width="18" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 13v-2M10.5 13V8M14 13v-3M17.5 13V7"/>',
   qr:   '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20v.01M17 20h4v-3"/>',
+  nghiPhep:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="M8.5 15l2.5 2.5 4.5-4.5"/>',
+  lich: '<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="M7 13h2M11 13h2M15 13h2M7 17h2M11 17h2"/>',
+  chamCong:'<path d="M9 4H7a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2"/><rect x="9" y="2.5" width="6" height="3" rx="1"/><path d="M9 11h6M9 15h6M9 19h3"/>',
 
 };
 function svg(ten, co = 24) {
